@@ -1,5 +1,3 @@
-h1. Home
-
 Welcome to the <i>jekyll_ext</i> wiki.
 
 <i>jekyll_ext</i> allows you to extend the wonderful "Jekyll":http://github.com/mojombo/jekyll static blog generator, but without creating your own fork. This project also allows users to make Jekyll extensions that can be shared across installations because they live inside the blog's directory. For more information on <i>jekyll_ext</i> and how to use it, read the blog post "Jekyll Extensions -= Pain":http://rfelix.com/2010/01/19/jekyll-extensions-minus-equal-pain/
