@@ -1,4 +1,4 @@
-Here's a list of extensions for Jekyll that use <i>jekyll_ext</i>.
+Here's a list of extensions for Jekyll that use <i>jekyll_ext</i>. Please add your own to the list.
 
 * "Raoul Felix's Extensions":http://github.com/rfelix/my_jekyll_extensions: archive generation, tag cloud generation, category list generation, tag and category iterators, post preview, and an extension that considers folders under the @_posts@ dir as categories.
 * "Jorge Dias' Monthly Archive":http://gist.github.com/324737: more info about this extension here: "Monthly Archives for Jekyll":http://mrdias.com/2010/03/08/monthly-archives-for-jekyll.html
