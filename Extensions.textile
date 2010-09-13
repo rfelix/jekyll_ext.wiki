@@ -1,5 +1,3 @@
-h1. Extensions
-
 Here's a list of extensions for Jekyll that use <i>jekyll_ext</i>.
 
 * "Raoul Felix's Extensions":http://github.com/rfelix/my_jekyll_extensions: archive generation, tag cloud generation, category list generation, tag and category iterators, post preview, and an extension that considers folders under the @_posts@ dir as categories.
